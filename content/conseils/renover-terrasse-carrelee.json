@@ -1,0 +1,97 @@
+{
+  "slug": "renover-terrasse-carrelee",
+  "category": "sols",
+  "title": "Terrasse carrelée abîmée : réparer ou refaire ? | Metbach",
+  "description": "Fissures, carreaux décollés, dégâts après l’hiver : quoi observer, quand faire examiner le support et quels postes comparer dans les devis de terrasse.",
+  "h1": "Terrasse carrelée abîmée : réparer quelques carreaux ou refaire ?",
+  "eyebrow": "Carrelage extérieur · Préparer les travaux",
+  "lead": "Des carreaux se détachent, une fissure traverse la terrasse ou des flaques restent après la pluie. Avant de choisir un nouveau carrelage, il faut savoir ce que le chantier doit corriger. Une reprise ponctuelle, une dépose et un recouvrement ne correspondent pas au même devis.",
+  "answer": "Ne décidez pas du nombre de carreaux à remplacer sur leur seul aspect. Faites examiner l’étendue des désordres et le support, puis demandez pourquoi la solution proposée est adaptée. Le devis doit distinguer ce qui est conservé, ce qui est retiré et les travaux qui restent à confirmer après examen. Une photo aide à préparer la visite ; elle ne permet pas de trancher seule.",
+  "service": {
+    "url": "/services/revetement-sol#carrelage-terrasse",
+    "label": "Carrelage et revêtements de terrasse",
+    "form": "revetement-sol",
+    "cta": "Votre terrasse a besoin d’une reprise ?",
+    "button": "Décrire ma terrasse",
+    "intro": "À Publier, Douvaine, Veigy-Foncenex ou dans notre zone du Chablais et du Genevois français, décrivez la surface, le revêtement et les défauts observés. Indiquez si la terrasse couvre un local ou présente des traces d’eau dessous. Nous précisons le périmètre de revêtement que nous pouvons étudier avant de préparer un devis."
+  },
+  "related": [],
+  "sections": [
+    {
+      "id": "observer",
+      "toc": "Décrire les défauts",
+      "h2": "Ce que vous pouvez relever sans démonter la terrasse",
+      "html": "<p>La <a href=\"https://www.qualitel.org/particuliers/travaux-renovation/definir-votre-projet-de-renovation/\" target=\"_blank\" rel=\"noopener\">check-list de préparation de QUALITEL</a> invite notamment à repérer les carreaux fissurés ou décollés. Pour votre premier échange, réunissez une vue d’ensemble et quelques détails :</p><ul><li>Les zones concernées : près de la maison, au bord, autour d’une évacuation ou réparties sur toute la surface.</li><li>La date d’apparition et l’évolution visible, notamment après un épisode de pluie ou de gel.</li><li>Les joints abîmés, les différences de niveau et les endroits où l’eau reste.</li><li>Les réparations déjà effectuées et les références du carrelage, si vous les avez.</li></ul><p>Prenez les photos depuis une partie stable et accessible. Ne soulevez pas les carreaux et n’ouvrez pas le support pour compléter votre demande. Si une zone se dérobe ou comporte des éléments coupants, évitez de la traverser.</p>"
+    },
+    {
+      "id": "comparer-solutions",
+      "toc": "Réparer ou refaire",
+      "h2": "Trois propositions possibles, trois périmètres à faire expliquer",
+      "html": "<p>Ces pistes se discutent après examen. Ce tableau vous aide à poser les bonnes questions ; il ne désigne pas une solution à distance.</p><div class=\"table-wrap\" role=\"region\" aria-label=\"Questions pour comparer les solutions de rénovation d’une terrasse carrelée\" tabindex=\"0\"><table><caption class=\"sr-only\">Ce qu’il faut faire préciser pour chaque solution proposée</caption><thead><tr><th scope=\"col\">Proposition</th><th scope=\"col\">Question à poser</th><th scope=\"col\">À retrouver dans le devis</th></tr></thead><tbody><tr><th scope=\"row\">Reprendre quelques carreaux</th><td>Pourquoi une intervention limitée suffit-elle dans mon cas ?</td><td>Zones reprises, éléments conservés et finition attendue entre ancien et nouveau.</td></tr><tr><th scope=\"row\">Déposer et refaire le revêtement</th><td>Que peut-on déjà chiffrer et que faudra-t-il vérifier après la dépose ?</td><td>Surfaces retirées, évacuation, préparation prévue et traitement des découvertes imprévues.</td></tr><tr><th scope=\"row\">Recouvrir le carrelage existant</th><td>Quelles vérifications permettent de conserver le support et de poser par-dessus ?</td><td>Solution retenue, préparation et conséquences sur les seuils, les portes et les évacuations.</td></tr></tbody></table></div><p>L’<a href=\"https://qualiteconstruction.com/wp-content/uploads/2024/05/Etude-Sols-Carreles-Vigilance-AQC.pdf\" target=\"_blank\" rel=\"noopener\">Agence Qualité Construction distingue plusieurs familles de désordres</a> : fissures, décollements et dégradations de surface. Une apparence voisine ne suffit donc pas à choisir la même réparation pour toutes les terrasses.</p>"
+    },
+    {
+      "id": "eau-et-gel",
+      "toc": "Eau et gel",
+      "h2": "Après l’hiver, ne regarder ni le carreau ni le gel seuls",
+      "html": "<p>Dans son étude sur les sols carrelés, l’AQC décrit des dégradations liées au gel et, pour l’extérieur, des problèmes associés à la pente du support ou au drainage. Des dégâts remarqués après l’hiver ne permettent pas, à eux seuls, d’identifier la cause.</p><p>Faites préciser comment le projet tient compte de l’eau, des raccords et de l’usage extérieur. Le choix concerne le revêtement <em>et</em> les produits associés. Le <a href=\"https://www.cstb.fr/nos-offres/toutes-nos-offres/certification-qb-mortiers-produits-connexes\" target=\"_blank\" rel=\"noopener\">CSTB rappelle l’importance de l’aptitude des mortiers et colles à l’usage et au support</a>. Demandez les références retenues ; une couleur ou la mention « extérieur » dans une annonce ne décrit pas tout le chantier.</p>"
+    },
+    {
+      "id": "limites-revetement",
+      "toc": "Quand élargir l’examen",
+      "h2": "Quand le problème dépasse le seul carrelage",
+      "html": "<p>Une fissure qui s’étend vers la maison, un affaissement ou une séparation visible entre la terrasse et le bâtiment demandent un examen adapté. <a href=\"https://www.qualitel.org/particuliers/travaux-renovation/fissures-maison/\" target=\"_blank\" rel=\"noopener\">QUALITEL recommande un diagnostic professionnel lorsque des fissures évoluent ou s’accompagnent d’autres désordres</a>.</p><p>Signalez aussi si votre terrasse est située au-dessus d’un local et si de l’eau apparaît en dessous. Une demande de revêtement ne couvre pas automatiquement l’examen de l’étanchéité ou de la structure. Ces sujets doivent être identifiés et confiés au professionnel compétent avant de confirmer la reprise du carrelage.</p><p>Notre demande de devis porte sur les <a href=\"/services/revetement-sol\">revêtements de sol et leurs finitions</a>. Elle ne constitue pas un diagnostic structurel ni un engagement à réaliser des travaux de dalle, de fondations ou d’étanchéité.</p>"
+    },
+    {
+      "id": "grille-devis",
+      "toc": "Comparer les devis",
+      "h2": "Les lignes à retrouver avant de comparer deux montants",
+      "html": "<p>Demandez à chaque entreprise de préciser les mêmes points. Une surface identique ne garantit pas que les deux propositions comprennent les mêmes travaux.</p><div class=\"table-wrap\" role=\"region\" aria-label=\"Grille de comparaison d’un devis de terrasse carrelée\" tabindex=\"0\"><table><caption class=\"sr-only\">Postes à préciser pour comparer les devis</caption><thead><tr><th scope=\"col\">Poste</th><th scope=\"col\">Ce que vous faites préciser</th></tr></thead><tbody><tr><th scope=\"row\">Périmètre</th><td>Surface étudiée, zones reprises et parties laissées en place.</td></tr><tr><th scope=\"row\">Dépose et évacuation</th><td>Éléments retirés, transport des déchets et nettoyage.</td></tr><tr><th scope=\"row\">Préparation</th><td>Interventions déjà prévues et points qui restent à confirmer après ouverture.</td></tr><tr><th scope=\"row\">Fourniture et pose</th><td>Référence du revêtement, format, disposition, découpes et produits associés.</td></tr><tr><th scope=\"row\">Finitions</th><td>Bords, seuils, jonctions et raccords compris dans la proposition.</td></tr><tr><th scope=\"row\">Organisation</th><td>Accès, déplacement du mobilier, protections et consignes de remise en service.</td></tr><tr><th scope=\"row\">Hors périmètre</th><td>Examens ou travaux d’autres métiers à prévoir séparément et accord nécessaire avant tout complément.</td></tr></tbody></table></div><p>Faites inscrire « inclus », « en option » ou « exclu » lorsqu’une ligne prête à confusion. Si deux solutions diffèrent, comparez d’abord leur périmètre et leur justification, puis leur montant. Notre page <a href=\"/preparer-travaux\">préparer ses travaux</a> complète cette liste pour le premier échange.</p>"
+    },
+    {
+      "id": "premier-echange",
+      "toc": "Préparer la visite",
+      "h2": "Les informations qui rendent votre demande exploitable",
+      "html": "<p>Indiquez votre commune, une surface approximative, l’ancienneté connue du revêtement et ce que vous souhaitez conserver. Ajoutez les défauts observés, les réparations précédentes et les contraintes de passage : entrée du logement, accès au jardin, mobilier à déplacer.</p><p>Précisez enfin votre objectif : remplacer des carreaux abîmés, rendre une terrasse de nouveau utilisable ou changer son aspect. Cette distinction permet de discuter du bon périmètre. Pour un projet dans le Chablais ou le Genevois français, consultez notre prestation de <a href=\"/services/revetement-sol#carrelage-terrasse\">rénovation de carrelage de terrasse</a> avant de décrire votre demande.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quelques carreaux cassés imposent-ils de refaire toute la terrasse ?",
+      "a": "Pas nécessairement, mais leur nombre ne suffit pas à décider. Demandez au professionnel de justifier une reprise limitée ou plus large après examen, en précisant les zones conservées et les limites de la proposition."
+    },
+    {
+      "q": "Peut-on recouvrir un ancien carrelage extérieur ?",
+      "a": "Ce n’est pas une solution à retenir sur photo. Il faut vérifier si l’existant peut être conservé, si la solution envisagée lui convient et ce que la nouvelle hauteur change aux seuils et aux évacuations. Faites expliquer ces vérifications dans la proposition."
+    },
+    {
+      "q": "Des dégâts apparus après le gel prouvent-ils que le carrelage est défectueux ?",
+      "a": "Non, leur date d’apparition ne suffit pas à établir l’origine. Le revêtement, sa mise en œuvre, le support et la gestion de l’eau doivent être examinés selon la situation. Évitez de commander un nouveau carrelage avant cet échange."
+    },
+    {
+      "q": "Une terrasse au-dessus d’un garage se prépare-t-elle comme une terrasse de jardin ?",
+      "a": "Signalez cette configuration dès la demande, surtout si des traces d’eau apparaissent dessous. Les questions d’étanchéité et de structure doivent être identifiées avant de chiffrer le seul revêtement, avec le professionnel compétent pour ces sujets."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Agence Qualité Construction — Sols carrelés : points de vigilance, étude de novembre 2019",
+      "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Etude-Sols-Carreles-Vigilance-AQC.pdf"
+    },
+    {
+      "label": "CSTB — Certification QB : aptitude à l’usage des mortiers et produits connexes",
+      "url": "https://www.cstb.fr/nos-offres/toutes-nos-offres/certification-qb-mortiers-produits-connexes"
+    },
+    {
+      "label": "QUALITEL — Définir son projet de rénovation et examiner les sols",
+      "url": "https://www.qualitel.org/particuliers/travaux-renovation/definir-votre-projet-de-renovation/"
+    },
+    {
+      "label": "QUALITEL — Fissures de maison : observation et diagnostic professionnel",
+      "url": "https://www.qualitel.org/particuliers/travaux-renovation/fissures-maison/"
+    }
+  ],
+  "status": "publishable",
+  "published": "2026-12-06",
+  "modified": "2026-12-06",
+  "reviewed": "2026-12-06"
+}

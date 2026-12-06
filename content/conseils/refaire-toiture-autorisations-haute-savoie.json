@@ -1,0 +1,95 @@
+{
+  "slug": "refaire-toiture-autorisations-haute-savoie",
+  "category": "toiture",
+  "title": "Refaire sa toiture en Haute-Savoie : autorisations | Metbach",
+  "description": "Entretien à l’identique, changement de tuiles, secteur protégé : préparez vos démarches de toiture à Publier, Thonon ou Évian avant les travaux.",
+  "h1": "Refaire sa toiture en Haute-Savoie : que vérifier avant les travaux ?",
+  "eyebrow": "Toiture · Démarches",
+  "lead": "Remplacer quelques tuiles, changer toute la couverture ou créer une fenêtre de toit ne pose pas les mêmes questions. Avant de choisir le matériau et de fixer la date du chantier, décrivez précisément le projet au service urbanisme de la commune où se trouve la maison.",
+  "answer": "Dans le cas général, un entretien ou une réparation ordinaire strictement à l’identique est dispensé de formalité. Un changement d’aspect extérieur nécessite une déclaration préalable. Le document d’urbanisme et une éventuelle protection patrimoniale restent à vérifier à l’adresse du bâtiment.",
+  "service": {
+    "url": "/services/couverture",
+    "label": "Couverture et rénovation de toiture",
+    "form": "couverture",
+    "cta": "Préparer votre projet de couverture",
+    "button": "Décrire mon projet",
+    "intro": "Indiquez la commune, le matériau actuel et ce que vous souhaitez changer. Recopiez les indications reçues de la mairie dans votre description, si vous en disposez. Nous répondons sous 24 h en général, 48 h au plus ; le calendrier des travaux se précise ensuite."
+  },
+  "related": [
+    "nettoyer-reparer-ou-refaire-toiture",
+    "prix-demoussage-toiture-haute-savoie",
+    "fuite-toiture-que-faire"
+  ],
+  "sections": [
+    {
+      "id": "nature-des-travaux",
+      "toc": "Décrire les travaux",
+      "h2": "Entretien ou changement d’aspect : la première distinction",
+      "html": "<p>Selon <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F36767\" target=\"_blank\" rel=\"noopener\">Service Public</a>, remplacer à l’identique suppose de conserver matériaux, couleurs et pente. Un nouveau modèle de tuile ou de gouttière peut changer l’aspect extérieur et relever d’une déclaration préalable.</p><p>Le mot « rénovation » sur un devis ne suffit donc pas. Notez séparément ce qui reste en place et ce qui change. Pour distinguer un entretien d’une réparation ou d’un remplacement, consultez notre guide <a href=\"/conseils/nettoyer-reparer-ou-refaire-toiture\">nettoyer, réparer ou refaire sa toiture</a>.</p><p>Une surélévation, la création de surface ou une transformation plus large sort de ce simple cas de réparation. Faites qualifier l’ensemble du projet par l’urbanisme avant de retenir une formalité.</p>"
+    },
+    {
+      "id": "regles-parcelle",
+      "toc": "Vérifier l’adresse",
+      "h2": "Le PLU se vérifie pour votre parcelle",
+      "html": "<p>Il n’existe pas une seule règle de toiture applicable à toute la Haute-Savoie. Demandez à la mairie quel document d’urbanisme et quelle zone concernent votre adresse, puis quelles dispositions s’appliquent à votre projet.</p><p>Préparez vos questions : le matériau prévu est-il accepté ? La teinte, la pente ou les éléments visibles sont-ils encadrés ? Une fenêtre de toit ou une modification de gouttière change-t-elle le dossier ? Même une intervention dispensée de formalité doit respecter les règles locales.</p><p>À Publier, la <a href=\"https://www.ville-publier.fr/demandes-dautorisation-durbanisme/\" target=\"_blank\" rel=\"noopener\">page municipale des autorisations</a> renvoie vers le PLU. Utilisez le document en vigueur pour l’adresse concernée, plutôt qu’une ancienne copie trouvée dans un moteur de recherche.</p>"
+    },
+    {
+      "id": "patrimoine",
+      "toc": "Secteur protégé",
+      "h2": "Près d’un monument : vérifier le cadre patrimonial",
+      "html": "<p>Un bâtiment peut relever d’une protection patrimoniale même si la maison elle-même n’est pas classée. L’<a href=\"https://www.culture.gouv.fr/regions/drac-auvergne-rhone-alpes/demarches-aides/demarches-specifiques-en-auvergne-rhone-alpes/demarches-et-conseils-patrimoine-urbanisme-qualite-architecturale/savoie-et-haute-savoie-fiches-conseils-architecture-et-urbanisme\" target=\"_blank\" rel=\"noopener\">UDAP de Savoie et Haute-Savoie</a> rappelle qu’en espace protégé, les travaux modifiant l’aspect extérieur sont soumis à une autorisation préalable nécessitant l’accord de l’architecte des Bâtiments de France.</p><p>Demandez d’abord si votre adresse est concernée et quelle procédure suivre. Ne transposez pas automatiquement la dispense du cas général à un bâtiment protégé. Les fiches de l’UDAP sur les couvertures anciennes donnent des repères ; elles ne remplacent ni les règles de la parcelle ni les prescriptions de votre dossier.</p>"
+    },
+    {
+      "id": "interlocuteurs",
+      "toc": "À qui s’adresser",
+      "h2": "Les interlocuteurs à Publier, Évian et Thonon",
+      "html": "<ul><li><strong>Publier :</strong> la <a href=\"https://www.ville-publier.fr/demandes-dautorisation-durbanisme/\" target=\"_blank\" rel=\"noopener\">Ville présente son guichet numérique et le dépôt papier</a>.</li><li><strong>Évian-les-Bains :</strong> la <a href=\"https://ville-evian.fr/cadre-de-vie/demarches-durbanisme/\" target=\"_blank\" rel=\"noopener\">rubrique Démarches d’urbanisme</a> rassemble les informations du service municipal.</li><li><strong>Thonon-les-Bains :</strong> le <a href=\"https://www.ville-thonon.fr/app/uploads/1/2026/08/0111-26-THONON-MAGAZINE-139-BAT9.pdf#page=15\" target=\"_blank\" rel=\"noopener\">magazine municipal explique les démarches et le contact urbanisme, page 15</a>. La Ville conseille de consulter le service avant de lancer son projet.</li></ul><p>Pour une autre commune du Chablais ou du Genevois français, partez de sa mairie. L’organisation du dépôt peut varier ; une démarche valable dans la commune voisine ne suffit pas pour votre maison.</p>"
+    },
+    {
+      "id": "preparer-echange",
+      "toc": "Préparer le dossier",
+      "h2": "Quoi préparer avant le devis et l’échange avec la mairie ?",
+      "html": "<p>Pour obtenir des réponses utiles, rassemblez les éléments suivants :</p><ol><li><strong>Le bâtiment :</strong> adresse, maison ou copropriété, référence de parcelle si vous la connaissez.</li><li><strong>L’état actuel :</strong> photos prises depuis un endroit sûr, matériau et couleur, sans monter sur le toit.</li><li><strong>Le projet :</strong> éléments conservés ou remplacés, référence et teinte envisagées, changements de forme ou d’ouvertures.</li><li><strong>Les contraintes connues :</strong> observations de la mairie, protection patrimoniale éventuelle, accès et occupation du terrain.</li><li><strong>Le devis :</strong> postes séparés, matériaux prévus, évacuation des déchets et conditions d’accès au chantier à faire préciser.</li></ol><p>Cette liste prépare le premier échange ; elle ne remplace pas la liste officielle des pièces du dossier. Faites préciser la formalité, les pièces et le calendrier applicables avant de commander le matériau. Si une autorisation est nécessaire, clarifiez avec l’urbanisme les conditions de démarrage avant de fixer le chantier.</p><p>Rénovation Metbach intervient en <a href=\"/services/couverture\">couverture depuis Publier</a>. Décrire le projet et les contraintes aide à préparer la visite ; le devis de travaux ne vaut pas autorisation d’urbanisme.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Faut-il déclarer un démoussage de toiture ?",
+      "a": "Dans le cas général, le nettoyage et le démoussage sans changement d’aspect relèvent de l’entretien dispensé de formalité. Vérifiez néanmoins les règles locales et une éventuelle protection du bâtiment auprès de la mairie."
+    },
+    {
+      "q": "Puis-je choisir librement une autre couleur de tuiles ?",
+      "a": "Vérifiez les dispositions applicables à votre adresse avant de commander. Un changement de couleur modifie l’aspect extérieur ; le projet doit être examiné dans le cadre de la démarche appropriée, avec les éventuelles prescriptions patrimoniales."
+    },
+    {
+      "q": "Le devis du couvreur remplace-t-il la déclaration préalable ?",
+      "a": "Non. Le devis décrit la prestation commerciale. La démarche d’urbanisme est distincte : demandez à votre mairie les pièces à fournir et les conditions à respecter avant le début des travaux."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Service Public — Autorisation pour réparer une toiture",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36767"
+    },
+    {
+      "label": "Ministère de la Culture — Fiches conseils Savoie et Haute-Savoie",
+      "url": "https://www.culture.gouv.fr/regions/drac-auvergne-rhone-alpes/demarches-aides/demarches-specifiques-en-auvergne-rhone-alpes/demarches-et-conseils-patrimoine-urbanisme-qualite-architecturale/savoie-et-haute-savoie-fiches-conseils-architecture-et-urbanisme"
+    },
+    {
+      "label": "Ville de Publier — Demandes d’autorisation d’urbanisme",
+      "url": "https://www.ville-publier.fr/demandes-dautorisation-durbanisme/"
+    },
+    {
+      "label": "Ville d’Évian — Démarches d’urbanisme",
+      "url": "https://ville-evian.fr/cadre-de-vie/demarches-durbanisme/"
+    },
+    {
+      "label": "Ville de Thonon — Magazine municipal n°139, page 15",
+      "url": "https://www.ville-thonon.fr/app/uploads/1/2026/08/0111-26-THONON-MAGAZINE-139-BAT9.pdf#page=15"
+    }
+  ],
+  "status": "publishable",
+  "published": "2026-12-06",
+  "modified": "2026-12-06",
+  "reviewed": "2026-12-06"
+}

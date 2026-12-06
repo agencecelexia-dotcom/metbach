@@ -6,7 +6,7 @@
   "h1": "Construire une piscine : autorisation, sécurité et impôts",
   "eyebrow": "Piscine · Démarches",
   "lead": "Avant le premier coup de pelle, une piscine enterrée demande de vérifier trois points : l’autorisation d’urbanisme, le dispositif de sécurité et les conséquences fiscales. Voici les règles générales, à confirmer auprès de votre mairie.",
-  "answer": "Jusqu’à 10 m² de bassin, une piscine enterrée ne demande pas d’autorisation dans le cas général. De 10 à 100 m², il faut une déclaration préalable ; au-delà, ou avec un abri de plus de 1,80 m, un permis de construire. Un dispositif de sécurité normalisé est obligatoire, et la piscine se déclare aux impôts dans les 90 jours suivant la fin des travaux.",
+  "answer": "La formalité dépend de la surface, de l’abri et du secteur. Hors secteur protégé, un bassin jusqu’à 10 m² sans abri haut est dispensé ; un abri de plus de 1,80 m sur ce petit bassin nécessite une déclaration pour l’abri. En secteur protégé, une déclaration est requise même jusqu’à 10 m². Consultez le tableau et la mairie pour votre projet.",
   "service": {
     "url": "/services/piscine",
     "label": "Construction de piscine",
@@ -21,7 +21,7 @@
       "id": "autorisation",
       "toc": "L’autorisation d’urbanisme",
       "h2": "Déclaration préalable ou permis de construire ?",
-      "html": "<p>Selon <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F35108\" target=\"_blank\" rel=\"noopener\">Service Public</a>, l’autorisation d’une piscine enterrée dépend de la surface du bassin et de la hauteur de son éventuel abri :</p><div class=\"table-wrap\" role=\"region\" aria-label=\"Autorisation d’urbanisme selon la piscine\" tabindex=\"0\"><table><caption class=\"sr-only\">Autorisation d’urbanisme selon la piscine</caption><thead><tr><th scope=\"col\">Votre piscine enterrée</th><th scope=\"col\">Démarche</th></tr></thead><tbody><tr><th scope=\"row\">Bassin jusqu’à 10 m²</th><td>Aucune autorisation dans le cas général ; le PLU peut imposer des règles</td></tr><tr><th scope=\"row\">Bassin de 10 à 100 m², sans abri ou avec un abri jusqu’à 1,80 m</th><td>Déclaration préalable en mairie</td></tr><tr><th scope=\"row\">Abri de plus de 1,80 m de haut</th><td>Permis de construire</td></tr><tr><th scope=\"row\">Bassin de plus de 100 m²</th><td>Permis de construire</td></tr></tbody></table></div><p>Le plan local d’urbanisme peut fixer des règles d’implantation ou d’aspect : il se consulte sur le <a href=\"https://www.geoportail-urbanisme.gouv.fr/\" target=\"_blank\" rel=\"noopener\">Géoportail de l’urbanisme</a> ou auprès du service urbanisme de la mairie. Aux abords d’un monument historique, l’architecte des Bâtiments de France donne son avis.</p>"
+      "html": "<p>Les règles de <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F31404\" target=\"_blank\" rel=\"noopener\">Service Public</a> distinguent surface du bassin, abri et secteur protégé. Pour une piscine permanente, hors secteur protégé :</p><div class=\"table-wrap\" role=\"region\" aria-label=\"Démarches pour une piscine permanente hors secteur protégé\" tabindex=\"0\"><table><caption>Piscine permanente — cas général</caption><thead><tr><th scope=\"col\">Bassin et abri</th><th scope=\"col\">Formalité</th></tr></thead><tbody><tr><th scope=\"row\">Jusqu’à 10 m², sans abri ou abri ≤ 1,80 m</th><td>Dispense de formalité</td></tr><tr><th scope=\"row\">Jusqu’à 10 m², abri > 1,80 m</th><td>Déclaration préalable pour l’abri</td></tr><tr><th scope=\"row\">Plus de 10 et jusqu’à 100 m², sans abri ou abri ≤ 1,80 m</th><td>Déclaration préalable</td></tr><tr><th scope=\"row\">Plus de 10 et jusqu’à 100 m², abri > 1,80 m</th><td>Permis de construire</td></tr><tr><th scope=\"row\">Plus de 100 m²</th><td>Permis de construire</td></tr></tbody></table></div><p><strong>En secteur protégé, une piscine jusqu’à 10 m² nécessite une déclaration préalable.</strong> Vérifiez votre adresse avec la mairie avant de retenir la dispense. Le PLU, le lotissement et la copropriété peuvent aussi encadrer le projet ; consultez leurs documents avant de fixer l’emplacement.</p>"
     },
     {
       "id": "securite",
@@ -50,8 +50,8 @@
   ],
   "faq": [
     {
-      "q": "Une piscine de moins de 10 m² doit-elle être déclarée ?",
-      "a": "Dans le cas général, non : aucune autorisation d’urbanisme n’est demandée jusqu’à 10 m² de bassin. Le plan local d’urbanisme peut toutefois imposer des règles : renseignez-vous auprès du service urbanisme de la mairie."
+      "q": "Une piscine de 10 m² ou moins doit-elle être déclarée ?",
+      "a": "Hors secteur protégé, une piscine permanente jusqu’à 10 m² sans abri ou avec un abri jusqu’à 1,80 m est dispensée de formalité. Un abri plus haut nécessite une déclaration pour l’abri. En secteur protégé, une déclaration préalable est requise même pour ce petit bassin. Vérifiez le projet avec la mairie."
     },
     {
       "q": "Quelle amende sans dispositif de sécurité ?",
@@ -64,8 +64,8 @@
   ],
   "sources": [
     {
-      "label": "Service Public — Installation ou construction d’une piscine privative",
-      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35108"
+      "label": "Service Public — Règles d’urbanisme des piscines, fiche mise à jour le 3 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31404"
     },
     {
       "label": "Service Public — Dispositif de sécurité des piscines privées familiales et collectives (vérifié le 13 février 2026)",
@@ -82,6 +82,6 @@
   ],
   "status": "publishable",
   "published": "2026-11-24",
-  "modified": "2026-11-24",
+  "modified": "2026-12-06",
   "reviewed": "2026-11-24"
 }

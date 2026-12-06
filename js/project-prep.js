@@ -9,4 +9,14 @@
   };
   checks.forEach(input => input.addEventListener('change', update));
   update();
+
+  const printButton = document.querySelector('[data-print-comparison]');
+  if (printButton) {
+    printButton.hidden = false;
+    printButton.addEventListener('click', () => {
+      document.body.classList.add('print-comparison');
+      window.print();
+    });
+    window.addEventListener('afterprint', () => document.body.classList.remove('print-comparison'));
+  }
 })();

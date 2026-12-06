@@ -5,7 +5,7 @@
   "description": "Une fuite au plafond ? Protégez les occupants, notez les signes utiles et préparez l’appel au couvreur et à l’assureur. Les premiers gestes expliqués.",
   "h1": "Fuite de toiture : les premiers gestes et le bon interlocuteur",
   "eyebrow": "Toiture · Infiltration",
-  "lead": "De l’eau au plafond, une tache qui grandit après la pluie : le premier objectif est de protéger les occupants. Ensuite, quelques observations permettent de préparer l’intervention sans essayer de réparer le toit soi-même.",
+  "lead": "Dans une maison du Chablais, une tache au plafond après la pluie ne permet pas de savoir immédiatement quelle partie du toit est en cause. Protégez les occupants, notez les circonstances et contactez le bon interlocuteur, que vous soyez propriétaire, locataire ou en copropriété.",
   "answer": "Ne montez pas sur la toiture. Éloignez les personnes et les biens de la zone touchée. Si l’eau approche d’une installation électrique, ne la touchez pas ; ne coupez le courant que depuis un tableau accessible au sec, sans vous exposer. Appelez un professionnel et prévenez votre assureur sans attendre.",
   "service": {
     "url": "/services/couverture",
@@ -16,7 +16,9 @@
     "intro": "Indiquez votre commune, depuis quand l’eau apparaît et ce que vous avez observé. Nous précisons avec vous les informations utiles et les disponibilités. Une fuite active mérite un appel ; le formulaire permet de décrire la situation."
   },
   "related": [
-    "nettoyer-reparer-ou-refaire-toiture"
+    "nettoyer-reparer-ou-refaire-toiture",
+    "gouttiere-qui-deborde",
+    "neige-toiture-que-faire"
   ],
   "sections": [
     {
@@ -41,13 +43,13 @@
       "id": "interlocuteur",
       "toc": "Choisir l’interlocuteur",
       "h2": "Qui contacter, et avec quelles informations ?",
-      "html": "<p>Si l’eau paraît liée au toit ou à ses raccords, contactez un couvreur. Si l’origine reste incertaine, expliquez-le d’emblée : la recherche doit précéder le choix des travaux. En location ou en copropriété, informez également le propriétaire ou le syndic des parties concernées.</p><p>Pour préparer le premier échange, rassemblez :</p><ol><li>la commune et les accès à la maison ;</li><li>la pièce touchée, la date d’apparition et les circonstances ;</li><li>les photos prises sans vous exposer ;</li><li>le matériau de couverture, si vous le connaissez ;</li><li>les réparations ou travaux récents, avec leurs documents.</li></ol><p>À Publier, Thonon-les-Bains ou Évian-les-Bains, précisez aussi les contraintes d’accès : cour étroite, stationnement, façade mitoyenne ou passage à conserver. Elles aident à préparer la visite, sans préjuger du délai d’intervention.</p>"
+      "html": "<p>Si l’eau paraît liée au toit ou à ses raccords, contactez un couvreur. Si l’origine reste incertaine, expliquez-le d’emblée : la recherche doit précéder le choix des travaux. En location ou en copropriété, informez également le propriétaire ou le syndic des parties concernées.</p><p>Pour préparer le premier échange, rassemblez :</p><ol><li>la commune et les accès à la maison ;</li><li>la pièce touchée, la date d’apparition et les circonstances ;</li><li>les photos prises sans vous exposer ;</li><li>le matériau de couverture, si vous le connaissez ;</li><li>les réparations ou travaux récents, avec leurs documents.</li></ol><p>À Publier, Thonon-les-Bains ou Évian-les-Bains, précisez aussi les contraintes d’accès : cour étroite, stationnement, façade mitoyenne ou passage à conserver. Elles aident à préparer la visite, sans préjuger du délai d’intervention.</p><p><strong>Vous êtes locataire ?</strong> Prévenez votre propriétaire ou gestionnaire sans attendre et déclarez les dégâts à votre assureur. En copropriété, signalez au syndic une origine possible dans les parties communes. Demandez qui organise la recherche et valide les travaux : l’occupant, le propriétaire et l’assureur peuvent avoir des rôles différents selon la situation.</p>"
     },
     {
       "id": "travaux",
       "toc": "Définir la suite",
       "h2": "Une réparation ciblée ou un chantier plus large ?",
-      "html": "<p>Une mesure provisoire peut être nécessaire avant les travaux définitifs. La solution dépend de la cause constatée, de l’état de la couverture et des conditions d’intervention. Une tache ne signifie pas, à elle seule, qu’il faut refaire tout le toit.</p><p>Demandez que la proposition distingue la recherche de l’origine, la protection éventuelle et les réparations retenues. Si plusieurs options sont envisagées, faites préciser ce que chacune traite et ce qui reste à surveiller.</p><p>Notre guide <a href=\"/conseils/nettoyer-reparer-ou-refaire-toiture\">nettoyer, réparer ou refaire sa toiture</a> aide à distinguer ces besoins. Pour préparer la visite, consultez aussi les <a href=\"/preparer-travaux#toiture\">informations utiles pour vos travaux de toiture</a>.</p>"
+      "html": "<p>Une mesure provisoire peut être nécessaire avant les travaux définitifs. La solution dépend de la cause constatée, de l’état de la couverture et des conditions d’intervention. Une tache ne signifie pas, à elle seule, qu’il faut refaire tout le toit.</p><p>Demandez que la proposition distingue la recherche de l’origine, la protection éventuelle et les réparations retenues. Si plusieurs options sont envisagées, faites préciser ce que chacune traite et ce qui reste à surveiller.</p><p>Notre guide <a href=\"/conseils/nettoyer-reparer-ou-refaire-toiture\">nettoyer, réparer ou refaire sa toiture</a> aide à distinguer ces besoins. Pour préparer la visite, consultez aussi les <a href=\"/preparer-travaux#toiture\">informations utiles pour vos travaux de toiture</a>.</p><p>La remise en état intérieure vient après le traitement de la cause et le séchage des supports, selon les démarches convenues avec l’assureur. Nous pouvons alors étudier les <a href=\"/services/petits-travaux\">reprises de peinture intérieure</a>, en précisant les surfaces et la préparation nécessaires.</p>"
     }
   ],
   "faq": [
@@ -62,6 +64,10 @@
     {
       "q": "Une fuite oblige-t-elle à refaire toute la toiture ?",
       "a": "Pas nécessairement. Le choix dépend de l’origine de l’eau, des éléments endommagés et de l’état général du toit. Une réparation localisée peut être envisagée après contrôle ; une photo seule ne permet pas de le confirmer."
+    },
+    {
+      "q": "Je suis locataire : qui prévenir si le toit fuit ?",
+      "a": "Prévenez rapidement votre propriétaire ou le gestionnaire et votre assureur, même si l’eau semble venir du toit. En copropriété, le syndic doit aussi être informé lorsque les parties communes sont concernées. L’organisation de la recherche et la prise en charge dépendent de l’origine et des contrats ; ne supposez pas que toutes les réparations sont automatiquement remboursées."
     }
   ],
   "sources": [
@@ -76,6 +82,6 @@
   ],
   "status": "publishable",
   "published": "2026-11-21",
-  "modified": "2026-11-21",
-  "reviewed": "2026-11-21"
+  "modified": "2026-12-06",
+  "reviewed": "2026-12-06"
 }

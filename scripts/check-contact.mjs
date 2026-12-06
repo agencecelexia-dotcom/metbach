@@ -341,7 +341,7 @@ for (const work_type of ['Nettoyage et démoussage de toiture', 'Couverture — 
 for (const work_type of ['', 'unsupported', '__proto__']) {
   assert.equal((await request({ ...valid(), work_type })).body.details, 'invalid_work_type');
 }
-for (const path of ['/contact', '/villes', '/conseils', '/conseils/fuite-toiture-que-faire', '/conseils/nettoyer-reparer-ou-refaire-toiture', '/conseils/comparer-devis-isolation-exterieure']) {
+for (const path of ['/contact', '/villes', '/conseils', '/conseils/fuite-toiture-que-faire', '/conseils/nettoyer-reparer-ou-refaire-toiture', '/conseils/comparer-devis-isolation-exterieure', '/conseils/refaire-toiture-autorisations-haute-savoie', '/conseils/renover-terrasse-carrelee']) {
   await request({ ...valid(), attribution: { source_page: path, landing_page: path } });
   assert.deepEqual(forwarded.at(-1).attribution, { source_page: path, landing_page: path });
 }

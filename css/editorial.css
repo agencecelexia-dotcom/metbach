@@ -207,6 +207,23 @@ body.site-page{padding-top:88px;background:var(--page)}
 .guide-table table{width:100%;border-collapse:collapse;text-align:left;min-width:520px;font-size:12px}
 .guide-table th{background:#E7EBE1;color:var(--ink);font-weight:600}
 .guide-table td,.guide-table th{padding:13px 16px;border-bottom:1px solid var(--line);line-height:1.7;vertical-align:top}
+[data-print-comparison][hidden]{display:none}
+.project-comparison caption{text-align:left;padding:14px 16px;font-weight:600}
+.project-comparison td{width:26%}
+.comparison-project{overflow-wrap:anywhere}
+@media print{
+ body.print-comparison .site-header,body.print-comparison .mobile-menu,body.print-comparison .site-footer,body.print-comparison .mobile-contact-bar,body.print-comparison .skip-link,body.print-comparison .consent-banner{display:none!important}
+ body.print-comparison .guide-hero,body.print-comparison .guide-toc,body.print-comparison .guide-content>section:not(#comparer-devis),body.print-comparison [data-print-comparison],body.print-comparison .project-comparison>.field-help{display:none!important}
+ body.print-comparison,body.print-comparison #main-content{padding:0!important;background:white!important;color:black!important}
+ body.print-comparison .editorial-container,body.print-comparison .guide-layout,body.print-comparison .guide-content{display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+ body.print-comparison #comparer-devis{margin:0;padding:0;border:0}
+ body.print-comparison #comparer-devis h2{font-size:24pt;margin:6pt 0}
+ body.print-comparison #comparer-devis p{font-size:10pt;line-height:1.4;margin:8pt 0}
+ body.print-comparison .guide-table{overflow:visible;margin:12pt 0}
+ body.print-comparison .guide-table table{min-width:0;font-size:10pt}
+ body.print-comparison .guide-table th,body.print-comparison .guide-table td{padding:7pt;line-height:1.35}
+ body.print-comparison .guide-table tr{break-inside:avoid}
+}
 .guide-content .text-link{margin-top:18px}
 @media(min-width:1440px){.editorial-container{width:min(100% - 128px,1340px)}.hero-visual{height:630px}}
 @media(max-width:1200px){.editorial-container{width:calc(100% - 64px)}.desktop-nav{gap:18px}.hero-grid{gap:40px}.hero-visual{height:540px}.hero-copy h1{font-size:60px}.hero-actions{gap:20px}.approach-grid,.area-grid{gap:65px}.quote-grid{gap:55px}.guide-grid{gap:70px}.footer-columns{gap:30px}}

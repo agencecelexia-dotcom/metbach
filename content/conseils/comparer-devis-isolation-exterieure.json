@@ -41,7 +41,7 @@
       "id": "demarches",
       "toc": "Démarches et aides",
       "h2": "Séparer le chantier, les autorisations et le financement",
-      "html": "<p>L’ITE modifie l’aspect extérieur du bâtiment : une déclaration préalable est nécessaire. Les règles locales et, selon la situation, les accords de copropriété ou les questions de limite de propriété sont à examiner. Consultez la <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F37924\" target=\"_blank\" rel=\"noopener\">fiche Service Public sur les démarches d’ITE</a> et la mairie avant de fixer le projet.</p><p>Pour les aides, la <a href=\"https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/conseils-pour-reussir-la-renovation-energetique-de-son-logement\" target=\"_blank\" rel=\"noopener\">DGCCRF recommande de consulter France Rénov’ et de comparer plusieurs devis</a>. Vérifiez les critères du dispositif, les qualifications requises et l’ordre des démarches avant de vous engager. Une aide supposée ne doit pas être présentée comme déjà acquise.</p><p>Dans votre comparaison, gardez deux lignes distinctes : le montant des travaux et les financements confirmés. Demandez qui accompagne les démarches, si cet accompagnement est compris et quelles décisions dépendent d’un organisme extérieur.</p>"
+      "html": "<p>L’ITE modifie l’aspect extérieur du bâtiment : une déclaration préalable est nécessaire. Les règles locales et, selon la situation, les accords de copropriété ou les questions de limite de propriété sont à examiner. Consultez la <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F37924\" target=\"_blank\" rel=\"noopener\">fiche Service Public sur les démarches d’ITE</a> et la mairie avant de fixer le projet.</p><p>Pour les aides, la <a href=\"https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/conseils-pour-reussir-la-renovation-energetique-de-son-logement\" target=\"_blank\" rel=\"noopener\">DGCCRF recommande de consulter France Rénov’ et de comparer plusieurs devis</a>. Vérifiez les critères du dispositif, les qualifications requises et l’ordre des démarches avant de vous engager. Une aide supposée ne doit pas être présentée comme déjà acquise.</p><p>Dans votre comparaison, gardez deux lignes distinctes : le montant des travaux et les financements confirmés. Demandez qui accompagne les démarches, si cet accompagnement est compris et quelles décisions dépendent d’un organisme extérieur.</p><p><strong>Rénovation Metbach n’est pas qualifiée RGE.</strong> Pour un financement exigeant cette qualification, vérifiez l’entreprise et le domaine de travaux concernés dans l’annuaire officiel <a href=\"https://france-renov.gouv.fr/annuaires-professionnels\" target=\"_blank\" rel=\"noopener\">France Rénov’</a> avant de signer. Un devis de notre entreprise ne constitue pas une confirmation d’éligibilité à une aide.</p>"
     },
     {
       "id": "premier-echange",
@@ -84,6 +84,6 @@
   ],
   "status": "publishable",
   "published": "2026-11-21",
-  "modified": "2026-11-21",
+  "modified": "2026-12-06",
   "reviewed": "2026-11-21"
 }

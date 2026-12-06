@@ -13,7 +13,7 @@
     "form": "couverture",
     "cta": "Une gouttière à reprendre ?",
     "button": "Décrire le problème",
-    "intro": "Indiquez votre commune, ce que vous observez et depuis quand, avec des photos prises depuis le sol. Nous répondons sous 24 h en général, 48 h au plus."
+    "intro": "Indiquez votre commune, ce que vous observez et depuis quand. Préparez des photos prises depuis un lieu sûr pour notre échange ; le formulaire recueille votre description. Nous répondons sous 24 h en général, 48 h au plus."
   },
   "related": [
     "prix-demoussage-toiture-haute-savoie",
@@ -76,6 +76,6 @@
   ],
   "status": "publishable",
   "published": "2026-11-24",
-  "modified": "2026-11-24",
+  "modified": "2026-12-06",
   "reviewed": "2026-11-24"
 }

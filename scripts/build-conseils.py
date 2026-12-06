@@ -37,6 +37,7 @@ CATEGORIES = {
     'toiture': ('Toiture', 'Fuites, réfection, entretien et choix des matériaux.'),
     'hiver': ('Neige et intempéries', 'Neige, grêle et tempêtes : protéger le toit en hiver.'),
     'zinguerie': ('Gouttières et zinguerie', 'Gouttières, chéneaux et raccords qui évacuent l’eau du toit.'),
+    'sols': ('Sols et terrasses', 'État du support, choix du revêtement et comparaison des devis.'),
     'isolation': ('Isolation extérieure et façades', 'Système, raccords et devis : préparer votre projet.'),
     'maconnerie': ('Maçonnerie', 'Murs, soutènements, dalles et fissures.'),
     'piscine': ('Piscines', 'Autorisations, sécurité et budget d’une piscine.'),
@@ -45,6 +46,7 @@ OG_IMAGE = {
     'toiture': ('toiture-tuiles.jpg', 1200, 1600, 'Couverture de maison en tuiles, avec ses raccords de toiture'),
     'hiver': ('toiture-tuiles.jpg', 1200, 1600, 'Couverture de maison en tuiles, avec ses raccords de toiture'),
     'zinguerie': ('toiture-tuiles.jpg', 1200, 1600, 'Couverture de maison en tuiles, avec ses raccords de toiture'),
+    'sols': ('terrasse-jardin.jpg', 1200, 1600, 'Illustration d’une terrasse donnant sur un jardin'),
     'isolation': ('bardage-bois-terrasse.jpg', 1600, 1066, 'Façade en bardage bois et terrasse extérieure'),
     'maconnerie': ('maison-renovation.jpg', 1600, 1200, 'Maison individuelle en rénovation'),
     'piscine': ('bardage-bois-terrasse.jpg', 1600, 1066, 'Façade en bardage bois et terrasse extérieure'),
@@ -169,7 +171,7 @@ def load():
         ids = [s['id'] for s in a['sections']]
         if len(ids) != len(set(ids)) or set(ids) & {'main', 'questions', 'devis', 'sources'}:
             sys.exit(f'{f.name}: duplicate or reserved section id')
-        if a['service']['form'] not in ('couverture', 'nettoyage-toiture', 'isolation-exterieure', 'maconnerie', 'piscine'):
+        if a['service']['form'] not in ('couverture', 'nettoyage-toiture', 'isolation-exterieure', 'maconnerie', 'piscine', 'revetement-sol'):
             sys.exit(f'{f.name}: unsupported service form value')
         if not a['service'].get('intro'):
             sys.exit(f'{f.name}: contextual service intro required')
@@ -284,7 +286,7 @@ def article_page(a, by_slug, header, footer):
 
 def hub_page(articles, header, footer):
     url = f'{ORIGIN}/conseils'
-    title = 'Conseils toiture et isolation extérieure | Metbach'
+    title = 'Conseils travaux en Haute-Savoie | Rénovation Metbach'
     description = ('Fuite, entretien ou réfection de toiture, devis d’isolation extérieure : des repères pour '
                    'préparer votre projet à Publier et dans le Chablais.')
     ordered = [a for c in CATEGORIES for a in articles if a['category'] == c]
@@ -318,11 +320,18 @@ def hub_page(articles, header, footer):
   {header}<main id="main" class="pt-16 lg:pt-20"><div class="editorial-container">
 <section class="guide-hero"><nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="/">Accueil</a> / <span aria-current="page">Conseils</span></nav>
 <p class="eyebrow mt-8">Conseils · Chablais et Genevois français</p>
-<h1>Conseils toiture et isolation : préparer votre projet</h1>
-<p class="guide-lead">Une fuite à comprendre, un entretien à prévoir ou des devis à comparer : partez du besoin de votre maison. Ces guides vous aident à préparer les bonnes informations avant un échange, à Publier et dans le Chablais.</p>
+<h1>Les bonnes questions avant vos travaux en Haute-Savoie</h1>
+<p class="guide-lead">Une fuite après la pluie, deux devis difficiles à comparer ou une toiture à refaire : commencez par votre situation. Rénovation Metbach vous aide à préparer les décisions et les informations utiles avant un échange avec l’entreprise, depuis Publier dans le Chablais et le Genevois français.</p>
 <p class="text-sm text-muted mt-4">{len(articles)} articles · mis à jour le <time datetime="{max(a['modified'] for a in articles)}">{fr_date(max(a['modified'] for a in articles))}</time></p></section>
-<div class="guide-layout"><nav class="guide-toc" aria-label="Rubriques"><strong>Rubriques</strong>{toc}<a href="#outils">Outils</a></nav><div class="guide-content">{blocks}
+<div class="guide-layout"><nav class="guide-toc" aria-label="Rubriques"><strong>Votre besoin</strong><a href="#par-ou-commencer">Par où commencer ?</a>{toc}<a href="#outils">Outils</a></nav><div class="guide-content">
+<section id="par-ou-commencer" class="hub-section"><h2>Quelle question vous amène ici ?</h2><div class="related-grid">
+<a href="/conseils/fuite-toiture-que-faire" class="related-card"><strong>Mon toit fuit : qui appeler et que faire ?</strong><span class="related-desc">Protéger les occupants, informer les bons interlocuteurs et préparer la recherche de la fuite.</span></a>
+<a href="/conseils/nettoyer-reparer-ou-refaire-toiture" class="related-card"><strong>Faut-il nettoyer, réparer ou refaire le toit ?</strong><span class="related-desc">Distinguer les travaux et comparer les postes inclus dans deux devis.</span></a>
+<a href="/conseils/prix-demoussage-toiture-haute-savoie" class="related-card"><strong>Comment comparer les prix d’un démoussage ?</strong><span class="related-desc">Des repères au m² et les différences de méthode, de surface et d’accès à faire préciser.</span></a>
+<a href="/conseils/refaire-toiture-autorisations-haute-savoie" class="related-card"><strong>Dois-je demander une autorisation à la mairie ?</strong><span class="related-desc">Aspect extérieur, secteur protégé et informations à réunir avant une réfection.</span></a>
+</div></section>{blocks}
 <section id="outils" class="hub-section"><h2>Outils pour préparer votre projet</h2><div class="related-grid"><a href="/preparer-travaux" class="related-card"><strong>Préparer ses travaux</strong><span class="related-desc">La liste des informations à réunir avant de demander un devis.</span></a><a href="/glossaire" class="related-card"><strong>Glossaire du bâtiment</strong><span class="related-desc">Les mots de la toiture, de la maçonnerie et de l’isolation, expliqués.</span></a></div></section>
+<section id="projet" class="article-cta"><h2>Votre situation est plus claire ?</h2><p>Indiquez votre commune, les travaux envisagés et ce que vous avez observé. Nous préciserons avec vous les informations utiles pour la suite.</p><div class="article-cta-actions"><a href="/contact#form" class="btn btn-primary">Décrire mon projet à Metbach</a></div></section>
 </div></div></div></main>
 
   {footer}</body>
